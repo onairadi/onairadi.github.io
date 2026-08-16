@@ -1,263 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adi Mattoo — Portfolio</title>
-  <meta name="description" content="Personal portfolio of Adi Mattoo — software builder." />
-  <link rel="stylesheet" href="style.css" />
-  <noscript>
-    <style>
-      .reveal {
-        opacity: 1 !important;
-        transform: none !important;
-      }
-    </style>
-  </noscript>
+<!--
+  OUTSTANDING PLACEHOLDERS — see PART 4 of the build brief.
+  Every item below is marked data-placeholder="true" in the markup.
+    1. Final hero mission statement ............ Segment 1, .hero-mission
+    2. Hero carousel photographs + captions ..... Segment 1, .carousel .slide (x4)
+    3. YouTube URLs + per-video metadata (3-4) .. Segment 3, .video-card (x4)
+    4. Service card images (3) .................. Segment 4, .service-card img (x3)
+    5. One-line description per service ......... Segment 4, .service-desc (x3)
+    6. Testimonials (3-4) ........................ Segment 5, .testimonial (x4)
+    7. Calendly URL .............................. Segment 6, #calendlyCta
+    8. LinkedIn / X / YouTube profile URLs ....... Segment 6, .social-links
+    9. Open Graph share image .................... <head>, og:image
+   10. Decision: text vs. logos in Segment 2 ...... Segment 2, .org-panel
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Mattoo — Content across mediums</title>
+<meta name="description" content="Aditya Mattoo — fifteen years in radio, advertising, IP building, personal brands and brand leadership. Portfolio, Bengaluru.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aditya Mattoo — Content across mediums">
+<meta property="og:description" content="Fifteen years in radio, advertising, IP building, personal brands and brand leadership.">
+<meta property="og:image" content="assets/og-image.png" data-placeholder="true">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='monospace' font-weight='700' font-size='18' fill='%23FFF200' text-anchor='middle'%3EAM%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Newsreader:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<noscript>
+  <style>
+    [data-reveal], .slide, .stage, .org-item, .video-card, .service-card, .testimonial { opacity: 1 !important; clip-path: none !important; transform: none !important; }
+    .slide { position: relative !important; }
+    .slide:not(:first-child) { display: none; }
+  </style>
+</noscript>
 </head>
 <body>
-  <div class="noise-overlay" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
 
-  <header class="site-header" id="header">
-    <div class="container header-inner">
-      <a href="#home" class="logo">Adi<span class="dot">.</span></a>
+<header class="site-nav">
+  <div class="site-nav__inner">
+    <a href="#top" class="site-nav__name">Aditya Mattoo</a>
+    <nav class="site-nav__links" aria-label="Section navigation">
+      <a href="#work">Work</a>
+      <a href="#host">Host</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-      <nav class="nav" id="nav">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
+<main id="top">
 
-      <a href="#contact" class="btn btn-primary btn-small header-cta">Let's Talk ↗</a>
+<!-- ============ SEGMENT 1 — HERO ============ -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="hero__grid">
 
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+    <div class="hero__text">
+      <p class="label-line"><span class="mono-label">Portfolio / Bengaluru / 2026</span></p>
+
+      <h1 class="hero__name">Aditya<br>Mattoo</h1>
+
+      <div class="hero__mission-wrap">
+        <span class="hr-short" aria-hidden="true"></span>
+        <p class="hero__mission" data-placeholder="true">
+          "Simplifying and scaling content for brands and founders."
+        </p>
+      </div>
+
+      <a href="#contact" class="hero__cta">
+        <span class="mono-label hero__cta-label">Available for work</span>
+        <span class="hr-short" aria-hidden="true"></span>
+        <span class="hero__cta-text">
+          Let's talk
+          <svg class="arrow" width="34" height="20" viewBox="0 0 34 20" fill="none" aria-hidden="true">
+            <path d="M1 10H33M33 10L24 1M33 10L24 19" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+      </a>
     </div>
-  </header>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="container hero-inner">
-        <p class="eyebrow reveal">+ Welcome to my portfolio</p>
-        <h1 class="hero-title reveal">
-          Hi, I'm <span class="highlight">Adi Mattoo</span><br />
-          I build things for<br />
-          the web.
-        </h1>
-        <p class="hero-tagline reveal">
-          Software developer crafting clean, functional, and thoughtful
-          digital experiences — from idea to shipped product.
-        </p>
-        <div class="hero-actions reveal">
-          <a href="#projects" class="btn btn-primary">View Projects ↗</a>
-          <a href="#contact" class="btn btn-outline">Get In Touch ↗</a>
-        </div>
+    <div class="hero__carousel-col">
+      <div class="carousel" id="carousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photographs of Aditya at work">
 
-        <div class="hero-tags reveal">
-          <span>+ Code</span>
-          <span>+ Design</span>
-          <span>+ Solve</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-      <div class="container">
-        <p class="section-label reveal">+ Who I Am</p>
-        <h2 class="section-title reveal">
-          About <span class="highlight">Me</span>
-        </h2>
-
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>
-              I'm a developer who enjoys turning ideas into real, working
-              software. I care about clean code, thoughtful design, and
-              building products that people actually enjoy using.
-            </p>
-            <p>
-              Whether it's a small side project or a full application, I
-              like getting into the details — from the first line of code
-              to the final polish. I'm always learning something new and
-              looking for the next interesting problem to solve.
-            </p>
-            <a href="#contact" class="btn btn-outline">Say Hello ↗</a>
+        <div class="carousel__frame">
+          <div class="slide is-active" data-placeholder="true" data-caption="On air, Radio City — Bengaluru, 2012">
+            <div class="ph-photo" style="--ph-bg:#111111;--ph-fg:#FFF200;">
+              <span>PHOTO PLACEHOLDER 1 / 4</span>
+            </div>
           </div>
+          <div class="slide" data-placeholder="true" data-caption="Shoot day, agency set — Mumbai, 2016">
+            <div class="ph-photo" style="--ph-bg:#2b2b2b;--ph-fg:#F5F5F3;">
+              <span>PHOTO PLACEHOLDER 2 / 4</span>
+            </div>
+          </div>
+          <div class="slide" data-placeholder="true" data-caption="Studio recording — Bengaluru, 2021">
+            <div class="ph-photo" style="--ph-bg:#111111;--ph-fg:#FFF200;">
+              <span>PHOTO PLACEHOLDER 3 / 4</span>
+            </div>
+          </div>
+          <div class="slide" data-placeholder="true" data-caption="On stage, brand summit — Bengaluru, 2025">
+            <div class="ph-photo" style="--ph-bg:#2b2b2b;--ph-fg:#F5F5F3;">
+              <span>PHOTO PLACEHOLDER 4 / 4</span>
+            </div>
+          </div>
+        </div>
 
-          <div class="about-stats reveal">
-            <div class="stat-card">
-              <p class="stat-number">3+</p>
-              <p class="stat-label">Years Coding</p>
-            </div>
-            <div class="stat-card">
-              <p class="stat-number">10+</p>
-              <p class="stat-label">Projects Built</p>
-            </div>
-            <div class="stat-card">
-              <p class="stat-number">100%</p>
-              <p class="stat-label">Curiosity Driven</p>
-            </div>
-            <div class="stat-card">
-              <p class="stat-number">∞</p>
-              <p class="stat-label">Still Learning</p>
-            </div>
+        <div class="carousel__meta">
+          <p class="carousel__caption mono-label" id="carouselCaption" data-placeholder="true">On air, Radio City — Bengaluru, 2012</p>
+
+          <div class="carousel__controls">
+            <button class="carousel__arrow" id="carouselPrev" aria-label="Previous photograph">
+              <svg width="22" height="14" viewBox="0 0 22 14" fill="none" aria-hidden="true"><path d="M21 7H1M1 7L8 1M1 7L8 13" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+            <div class="carousel__track" id="carouselTrack" role="tablist" aria-label="Choose photograph"></div>
+            <button class="carousel__arrow" id="carouselNext" aria-label="Next photograph">
+              <svg width="22" height="14" viewBox="0 0 22 14" fill="none" aria-hidden="true"><path d="M1 7H21M21 7L14 1M21 7L14 13" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
           </div>
         </div>
       </div>
-    </section>
+    </div>
 
-    <!-- SKILLS -->
-    <section class="skills" id="skills">
-      <div class="container">
-        <p class="section-label reveal">+ What I Do</p>
-        <h2 class="section-title reveal">
-          My <span class="highlight">Skills</span>
-        </h2>
+  </div>
+</section>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <span class="skill-icon">🧩</span>
-            <h3>Web Development</h3>
-            <p>Building responsive, accessible websites and apps with modern HTML, CSS, and JavaScript.</p>
-          </div>
-          <div class="skill-card reveal">
-            <span class="skill-icon">⚙️</span>
-            <h3>Problem Solving</h3>
-            <p>Breaking down complex problems into clear, maintainable solutions.</p>
-          </div>
-          <div class="skill-card reveal">
-            <span class="skill-icon">🎨</span>
-            <h3>UI / UX Design</h3>
-            <p>Designing interfaces that feel simple, intuitive, and visually consistent.</p>
-          </div>
-          <div class="skill-card reveal">
-            <span class="skill-icon">🗄️</span>
-            <h3>Backend &amp; APIs</h3>
-            <p>Designing and building reliable APIs and server-side logic.</p>
-          </div>
-          <div class="skill-card reveal">
-            <span class="skill-icon">🔧</span>
-            <h3>Tooling &amp; Git</h3>
-            <p>Comfortable with version control, build tools, and everyday dev workflows.</p>
-          </div>
-          <div class="skill-card reveal">
-            <span class="skill-icon">🚀</span>
-            <h3>Fast Learning</h3>
-            <p>Picking up new languages, frameworks, and tools quickly when a project calls for it.</p>
-          </div>
-        </div>
+<!-- ============ SEGMENT 2 — PREVIOUS WORK ============ -->
+<section class="work" id="work" aria-label="Previous work">
+  <div class="section-inner">
+    <p class="mono-label section-eyebrow">Segment 02 / Previous Work</p>
+    <h2 class="section-headline">Content, across mediums</h2>
+
+    <div class="stage-row" id="stageRow" role="tablist" aria-label="Career stages">
+      <!-- populated by JS from STAGES data, static fallback below for no-JS -->
+      <noscript>
+        <ol class="stage-row__noscript">
+          <li><span class="stage-num">01</span> Radio</li>
+          <li><span class="stage-num">02</span> Advertising</li>
+          <li><span class="stage-num">03</span> Building IPs</li>
+          <li><span class="stage-num">04</span> Building Personal Brands</li>
+          <li><span class="stage-num">05</span> Leading Brand</li>
+        </ol>
+      </noscript>
+    </div>
+
+    <div class="hr-full" aria-hidden="true"></div>
+
+    <div class="org-panel" id="orgPanel" aria-live="polite">
+      <div class="org-panel__items" id="orgItems"></div>
+      <p class="org-panel__counter mono-label" id="stageCounter">01 / 05</p>
+    </div>
+
+    <div class="stage-row-mobile" id="stageRowMobile" role="tablist" aria-label="Career stages"></div>
+
+    <noscript>
+      <div class="org-panel__noscript">
+        <p><strong>01 Radio —</strong> FM Rainbow, Radio City</p>
+        <p><strong>02 Advertising —</strong> Hero, Mattel, Cadbury, Bajaj, Sab TV, OnePlus, Fortune</p>
+        <p><strong>03 Building IPs —</strong> Times of India, Hindustan Times, Audible, Spotify, Rajasthan Royals, GlaxoSmithKline, Moneyview, Acko</p>
+        <p><strong>04 Building Personal Brands —</strong> Dheeraj Sinha, Cuterus, Divija Bhasin, Masoom Minawala</p>
+        <p><strong>05 Leading Brand —</strong> Marzi</p>
       </div>
-    </section>
+    </noscript>
+  </div>
+</section>
 
-    <!-- PROJECTS -->
-    <section class="projects" id="projects">
-      <div class="container">
-        <p class="section-label reveal">+ Selected Work</p>
-        <h2 class="section-title reveal">
-          My <span class="highlight">Projects</span>
-        </h2>
+<!-- ============ SEGMENT 3 — AS A HOST ============ -->
+<section class="host" id="host" aria-label="As a host">
+  <div class="section-inner">
+    <p class="mono-label section-eyebrow">Segment 03 / On Camera</p>
+    <h2 class="section-headline">As a host</h2>
 
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-1" aria-hidden="true">
-              <span>01</span>
-            </div>
-            <div class="project-body">
-              <h3>Project One</h3>
-              <p>A short description of this project goes here — what it does and the problem it solves.</p>
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo ↗</a>
-                <a href="#" class="project-link">Source Code ↗</a>
-              </div>
-            </div>
-          </article>
+    <div class="video-grid">
 
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-2" aria-hidden="true">
-              <span>02</span>
-            </div>
-            <div class="project-body">
-              <h3>Project Two</h3>
-              <p>A short description of this project goes here — what it does and the problem it solves.</p>
-              <div class="project-tags">
-                <span>React</span>
-                <span>Node.js</span>
-                <span>API</span>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo ↗</a>
-                <a href="#" class="project-link">Source Code ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-3" aria-hidden="true">
-              <span>03</span>
-            </div>
-            <div class="project-body">
-              <h3>Project Three</h3>
-              <p>A short description of this project goes here — what it does and the problem it solves.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>Data</span>
-                <span>Automation</span>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo ↗</a>
-                <a href="#" class="project-link">Source Code ↗</a>
-              </div>
-            </div>
-          </article>
+      <article class="video-card video-card--1" data-placeholder="true">
+        <div class="video-card__thumb" data-video-id="dQw4w9WgXcQ" tabindex="0" role="button" aria-label="Play video: Episode title pending — Show name, Year">
+          <div class="ph-photo ph-video" style="--ph-bg:#111111;--ph-fg:#FFF200;"><span>VIDEO THUMBNAIL PLACEHOLDER</span></div>
+          <span class="play-circle" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20" fill="none"><path d="M17 10L0.5 19.33V0.67L17 10Z" fill="currentColor"/></svg></span>
         </div>
-      </div>
-    </section>
+        <p class="mono-label video-card__meta" data-placeholder="true">Show name pending | 2024 | 12:40</p>
+      </article>
 
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <p class="section-label reveal">+ Get In Touch</p>
-        <h2 class="section-title reveal">
-          Let's Build Something <span class="highlight">Together</span>
-        </h2>
-        <p class="contact-text reveal">
-          Have a project in mind, a question, or just want to say hi?
-          My inbox is always open.
-        </p>
-
-        <div class="contact-actions reveal">
-          <a href="mailto:adi.mattoo@gmail.com" class="btn btn-primary">Email Me ↗</a>
+      <article class="video-card video-card--2" data-placeholder="true">
+        <div class="video-card__thumb" data-video-id="dQw4w9WgXcQ" tabindex="0" role="button" aria-label="Play video: Episode title pending — Show name, Year">
+          <div class="ph-photo ph-video" style="--ph-bg:#2b2b2b;--ph-fg:#F5F5F3;"><span>VIDEO THUMBNAIL PLACEHOLDER</span></div>
+          <span class="play-circle" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20" fill="none"><path d="M17 10L0.5 19.33V0.67L17 10Z" fill="currentColor"/></svg></span>
         </div>
+        <p class="mono-label video-card__meta" data-placeholder="true">Show name pending | 2023 | 08:15</p>
+      </article>
 
-        <div class="social-links reveal">
-          <a href="https://github.com/onairadi" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-          <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-          <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="social-link">Twitter</a>
-          <a href="mailto:adi.mattoo@gmail.com" class="social-link">Email</a>
+      <article class="video-card video-card--3" data-placeholder="true">
+        <div class="video-card__thumb" data-video-id="dQw4w9WgXcQ" tabindex="0" role="button" aria-label="Play video: Episode title pending — Show name, Year">
+          <div class="ph-photo ph-video" style="--ph-bg:#111111;--ph-fg:#FFF200;"><span>VIDEO THUMBNAIL PLACEHOLDER</span></div>
+          <span class="play-circle" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20" fill="none"><path d="M17 10L0.5 19.33V0.67L17 10Z" fill="currentColor"/></svg></span>
         </div>
-      </div>
-    </section>
-  </main>
+        <p class="mono-label video-card__meta" data-placeholder="true">Show name pending | 2023 | 21:03</p>
+      </article>
+
+      <article class="video-card video-card--4" data-placeholder="true">
+        <div class="video-card__thumb" data-video-id="dQw4w9WgXcQ" tabindex="0" role="button" aria-label="Play video: Episode title pending — Show name, Year">
+          <div class="ph-photo ph-video" style="--ph-bg:#2b2b2b;--ph-fg:#F5F5F3;"><span>VIDEO THUMBNAIL PLACEHOLDER</span></div>
+          <span class="play-circle" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20" fill="none"><path d="M17 10L0.5 19.33V0.67L17 10Z" fill="currentColor"/></svg></span>
+        </div>
+        <p class="mono-label video-card__meta" data-placeholder="true">Show name pending | 2022 | 15:52</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGMENT 4 — SERVICES ============ -->
+<section class="services" id="services" aria-label="Services I offer">
+  <div class="section-inner">
+    <p class="mono-label section-eyebrow">Segment 04 / Work With Me</p>
+    <h2 class="section-headline">Services, I offer</h2>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-card__img ph-photo" style="--ph-bg:#111111;--ph-fg:#FFF200;" data-placeholder="true"><span>IMAGE PLACEHOLDER</span></div>
+        <span class="hr-short" aria-hidden="true"></span>
+        <p class="mono-label service-num">01</p>
+        <h3 class="service-title">Content Strategy 0→1</h3>
+        <p class="service-desc" data-placeholder="true">One-line description of this service, pending from Aditya.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__img ph-photo" style="--ph-bg:#2b2b2b;--ph-fg:#F5F5F3;" data-placeholder="true"><span>IMAGE PLACEHOLDER</span></div>
+        <span class="hr-short" aria-hidden="true"></span>
+        <p class="mono-label service-num">02</p>
+        <h3 class="service-title">Founder-Led Storytelling</h3>
+        <p class="service-desc" data-placeholder="true">One-line description of this service, pending from Aditya.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__img ph-photo" style="--ph-bg:#111111;--ph-fg:#FFF200;" data-placeholder="true"><span>IMAGE PLACEHOLDER</span></div>
+        <span class="hr-short" aria-hidden="true"></span>
+        <p class="mono-label service-num">03</p>
+        <h3 class="service-title">End-to-End Production</h3>
+        <p class="service-desc" data-placeholder="true">One-line description of this service, pending from Aditya.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGMENT 5 — TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonials" aria-label="Testimonials">
+  <div class="section-inner">
+    <p class="mono-label section-eyebrow">Segment 05 / What People Say</p>
+    <h2 class="sr-only">Testimonials</h2>
+
+    <div class="testimonial testimonial--wide" data-placeholder="true">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <blockquote>
+        <p>DUMMY PLACEHOLDER TESTIMONIAL — this is not a real quote. Replace with an actual testimonial before launch. Lorem ipsum dolor sit amet, quoted here purely to hold the layout and typographic scale.</p>
+      </blockquote>
+      <footer>
+        <p class="mono-label">Placeholder Name</p>
+        <p class="mono-label testimonial__role">Placeholder Role, Placeholder Company</p>
+      </footer>
+    </div>
+    <div class="hr-full" aria-hidden="true"></div>
+
+    <div class="testimonial testimonial--mid" data-placeholder="true">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <blockquote>
+        <p>PLACEHOLDER QUOTE TEXT — sample dummy content standing in for a real testimonial. Do not treat as genuine feedback.</p>
+      </blockquote>
+      <footer>
+        <p class="mono-label">Placeholder Name</p>
+        <p class="mono-label testimonial__role">Placeholder Role, Placeholder Company</p>
+      </footer>
+    </div>
+    <div class="hr-full" aria-hidden="true"></div>
+
+    <div class="testimonial testimonial--narrow" data-placeholder="true">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <blockquote>
+        <p>ANOTHER DUMMY TESTIMONIAL PLACEHOLDER — filler text only.</p>
+      </blockquote>
+      <footer>
+        <p class="mono-label">Placeholder Name</p>
+        <p class="mono-label testimonial__role">Placeholder Role, Placeholder Company</p>
+      </footer>
+    </div>
+    <div class="hr-full" aria-hidden="true"></div>
+
+    <div class="testimonial testimonial--mid" data-placeholder="true">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <blockquote>
+        <p>PLACEHOLDER TESTIMONIAL FOUR — sample text pending Aditya's real quotes.</p>
+      </blockquote>
+      <footer>
+        <p class="mono-label">Placeholder Name</p>
+        <p class="mono-label testimonial__role">Placeholder Role, Placeholder Company</p>
+      </footer>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ SEGMENT 6 — GET IN TOUCH ============ -->
+<section class="contact" id="contact" aria-label="Get in touch">
+  <div class="section-inner">
+    <p class="mono-label section-eyebrow"><span class="hr-short" aria-hidden="true"></span>Segment 06 / Get in Touch</p>
+    <h2 class="contact__headline">Let's talk</h2>
+
+    <div class="contact__row">
+      <button class="contact__cta" id="calendlyCta" data-placeholder="true" data-calendly-url="https://calendly.com/PLACEHOLDER">
+        <span class="mono-label">Book a slot</span>
+        <span class="contact__cta-text">
+          Schedule a call
+          <svg class="arrow" width="34" height="20" viewBox="0 0 34 20" fill="none" aria-hidden="true">
+            <path d="M1 10H33M33 10L24 1M33 10L24 19" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+      </button>
+
+      <nav class="social-links" aria-label="Social profiles">
+        <a href="#" data-placeholder="true" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#" data-placeholder="true" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="#" data-placeholder="true" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </nav>
+    </div>
+  </div>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Adi Mattoo. All rights reserved.</p>
-      <a href="#home" class="back-to-top">Back to top ↑</a>
-    </div>
+    <p class="mono-label">Aditya Mattoo — Bengaluru, India — 2026</p>
   </footer>
+</section>
 
-  <script src="script.js"></script>
+</main>
+
+<script src="script.js" defer></script>
 </body>
 </html>
